@@ -21,6 +21,8 @@
 ![Editing Home · KP2301_cpe103-test-group-17 Wiki - Google Chrome 20_9_2565 20_12_21](https://user-images.githubusercontent.com/110970175/191273164-55727f04-1b59-4631-aed9-dd0a7b7ef2c4.png)
 
 
+ในด่านที่ 3 
+
 **_**วิธีการเล่นเกมส์ มุกงฮวา**_**
 
 1. ผู้เล่นสามารถควบคุมตัวละครในเกมส์ให้เดินไปทางด้านขวาได้ด้วยการกดปุ่ม d บน keyboard 
